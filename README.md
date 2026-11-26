@@ -26,3 +26,7 @@ cat /output/entry.txt
 - Competition: `u-0xb3e689-one-star-review-of-something-essential-c7234629` — "One-Star Review of Something Essential"
 - Prize: $5 total, top 5 split $1 each, free to enter
 - Closes: Friday 27 November 2026, 05:20 WIB (22:20 UTC, 26 Nov)
+
+## License
+
+MIT — see `LICENSE`.

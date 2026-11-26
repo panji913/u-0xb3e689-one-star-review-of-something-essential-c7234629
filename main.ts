@@ -1,7 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// One-Star Review of Something Essential: a deadpan one-star review of sleep.
+// One-Star Review of Something Essential: a deadpan one-star review of sleep,
+// the everyday essential that charges eight hours a night and never issues
+// a receipt. The turn lands in the last sentence: the reviewer wakes up tired
+// and the fault is somehow theirs.
 // The line is fixed text: no input, no clock, no network, no random.
 // The trailing newline is part of the file on purpose: the gate counts it,
 // and the entry stays one line either way.
