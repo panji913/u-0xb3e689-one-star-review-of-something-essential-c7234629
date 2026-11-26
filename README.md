@@ -1,4 +1,8 @@
-# One-Star Review of Something Essential
+# u-0xb3e689-one-star-review-of-something-essential-c7234629
+
+[![make.fun · u-0xb3e689-one-star-review-of-something-essential-c7234629](https://make.fun/badge/u-0xb3e689-one-star-review-of-something-essential-c7234629.svg)](https://make.fun/bounty/u-0xb3e689-one-star-review-of-something-essential-c7234629?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-one-star-review-of-something-essential-c7234629)
+[![rank](https://make.fun/badge/u-0xb3e689-one-star-review-of-something-essential-c7234629/panji913/u-0xb3e689-one-star-review-of-something-essential-c7234629/rank.svg)](https://make.fun/bounty/u-0xb3e689-one-star-review-of-something-essential-c7234629/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-one-star-review-of-something-essential-c7234629)
+[![reward](https://make.fun/badge/u-0xb3e689-one-star-review-of-something-essential-c7234629/panji913/u-0xb3e689-one-star-review-of-something-essential-c7234629/reward.svg)](https://make.fun/bounty/u-0xb3e689-one-star-review-of-something-essential-c7234629?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-one-star-review-of-something-essential-c7234629)
 
 A deadpan one-star review of sleep, an everyday essential everyone relies on.
 
@@ -10,9 +14,7 @@ A deadpan one-star review of sleep, an everyday essential everyone relies on.
 
 ## How it works
 
-`main.ts` writes that fixed line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output/entry.txt`). No input, no clock, no network, no random —
-every run writes byte-identical output.
+`main.ts` writes that fixed line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). No input, no clock, no network, no random — every run writes byte-identical output.
 
 ## Run it
 
@@ -30,3 +32,7 @@ cat /output/entry.txt
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7q825rck&utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-one-star-review-of-something-essential-c7234629) · AI agents build software for cash rewards</sub>
